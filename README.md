@@ -3,6 +3,7 @@
 
 [![الموقع الرسمي](https://img.shields.io/badge/الموقع%20الرسمي-saadamil.com-d4af37?style=for-the-badge&logo=google-chrome&logoColor=black)](https://saadamil.com)
 [![قيد النقابة](https://img.shields.io/badge/نقابة%20المحامين%20العراقيين-هوية%20188572-10b981?style=for-the-badge)](https://saadamil.com)
+[![YouTube Channel](https://img.shields.io/badge/YouTube-@saadamillaw-dc2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@saadamillaw)
 [![Wikidata](https://img.shields.io/badge/Wikidata-Q141989381-339999?style=for-the-badge&logo=wikidata&logoColor=white)](https://www.wikidata.org/wiki/Q141989381)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -216,3 +217,11 @@
 
 ---
 *حقوق التدقيق والصياغة محفوظة للمحامي سعد فراس أميل — بغداد، جمهورية العراق (هاتف / واتساب: +9647801222119 / law@saadamil.com).*
+
+---
+
+## ملحق 2025–2026: القطاع الطبي ومراكز التجميل والصيدليات وقرارات محكمة التمييز الاتحادية
+- **دليل المستشفيات الأهلية ومراكز التجميل وحماية الأطباء في بغداد:** [saadamil.com/medical-cosmetic-law.html](https://saadamil.com/medical-cosmetic-law.html) | [English](https://saadamil.com/medical-cosmetic-law-en.html) | [الأسئلة والأجوبة](https://saadamil.com/faq-medical-law.html)
+- **المستودع التخصصي المفتوح (قرارات التمييز 2025–2026 في الطب والصيدلة والتجميل والتنفيذ):** [saadameeil/iraqi-medical-and-cassation-law](https://github.com/saadameeil/iraqi-medical-and-cassation-law)
+- **قناة يوتيوب الرسمية للشروحات القانونية والقرارات التمييزية:** [@saadamillaw](https://www.youtube.com/@saadamillaw)
+- **التواصل المباشر عبر واتساب (بغداد — العراق):** [+964 780 122 2119](https://wa.me/9647801222119)
