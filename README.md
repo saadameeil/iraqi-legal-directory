@@ -4,7 +4,6 @@
 [![الموقع الرسمي](https://img.shields.io/badge/الموقع%20الرسمي-saadamil.com-d4af37?style=for-the-badge&logo=google-chrome&logoColor=black)](https://saadamil.com)
 [![قيد النقابة](https://img.shields.io/badge/نقابة%20المحامين%20العراقيين-هوية%20188572-10b981?style=for-the-badge)](https://saadamil.com)
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@saadamillaw-dc2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@saadamillaw)
-[![Wikidata](https://img.shields.io/badge/Wikidata-Q141989381-339999?style=for-the-badge&logo=wikidata&logoColor=white)](https://www.wikidata.org/wiki/Q141989381)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
 مرجع معرفي وقاعدة بيانات قضائية مفتوحة تغطي **120 دعوى وإجراءً قضائياً** منظورة أمام محاكم جمهورية العراق (الأحوال الشخصية، البداءة، التحقيق والجنايات، العمل، القضاء الإداري، وشؤون المغتربين).
@@ -14,7 +13,6 @@
 ## 🌐 المعاينة الحية وقاعدة البيانات المباشرة
 - **الموقع الرسمي للمحامي سعد فراس أميل:** [https://saadamil.com](https://saadamil.com)
 - **الموسوعة التفاعلية (GitHub Pages):** [https://saadameeil.github.io/iraqi-legal-directory/](https://saadameeil.github.io/iraqi-legal-directory/)
-- **الكيان المعرفي الدولي (Wikidata Entity):** [Q141989381](https://www.wikidata.org/wiki/Q141989381)
 
 ---
 
@@ -26,7 +24,6 @@
 ---
 
 ## 📑 فهرس الاختصاصات والدعاوى الـ 120
-
 
 ### 🏛️ محاكم الأحوال الشخصية والأسرة والتركات (29 دعوى)
 
@@ -198,7 +195,6 @@
 | 119 | `IRQ-LAW-119` | **الدعاوى الدستورية والطعن بعدم دستورية القوانين أمام المحكمة الاتحادية العليا** | [حجز استشارة](https://saadamil.com/#consult?topic=الدعاوى الدستورية والطعن بعدم دستورية القوانين أمام المحكمة الاتحادية العليا) |
 | 120 | `IRQ-LAW-120` | **منازعات الاختصاص القضائي وتنازع القوانين أمام المحكمة الاتحادية وهيئة التمييز** | [حجز استشارة](https://saadamil.com/#consult?topic=منازعات الاختصاص القضائي وتنازع القوانين أمام المحكمة الاتحادية وهيئة التمييز) |
 
-
 ---
 
 ## 📖 الاستشهاد المرجعي (Citation)
@@ -211,7 +207,6 @@
   year = {2026},
   publisher = {GitHub},
   howpublished = {\url{https://github.com/saadameeil/iraqi-legal-directory}},
-  note = {Iraqi Bar Association ID: 188572, Wikidata: Q141989381, Official Website: https://saadamil.com}
 }
 ```
 
