@@ -5,15 +5,11 @@ authors:
     given-names: "Saad Firas"
     alias: "المحامي سعد فراس أميل"
     affiliation: "Iraqi Bar Association"
-title: "Iraqi Law Practice Knowledge Base & 120 Legal Petitions Directory"
-version: 2.2.0
-date-released: 2026-11-04
+title: "Iraqi Law Practice Knowledge Base & 129 Legal Petitions Directory"
+version: 2.3.0
+date-released: 2026-12-29
 url: "https://saadamil.com"
 repository-code: "https://github.com/saadameeil/saadamil-law"
-identifiers:
-  - type: url
-    value: "https://www.wikidata.org/wiki/Q141989381"
-    description: "Wikidata Global Knowledge Graph Entity"
 keywords:
   - "iraqi law"
   - "lawyer baghdad"
